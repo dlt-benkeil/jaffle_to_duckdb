@@ -16,6 +16,7 @@ def jaffle_shop_source():
         base_url="https://jaffle-shop.scalevector.ai/api/v1/",
         paginator=HeaderLinkPaginator()
     )
+    
 
     @dlt.resource(name="customers", parallelized=True)
     def jaffle_customers():
